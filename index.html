@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cambridge American Think</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <h1 class="site-title">Cambridge American Think</h1>
+      <p class="site-subtitle">First Edition</p>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container" role="main">
+    <section aria-labelledby="grid-title">
+      <h2 id="grid-title" class="visually-hidden">Book List</h2>
+
+      <div class="grid" id="livros-grid">
+        <!-- Cada card é um link para o respectivo livro -->
+        <a class="card" href="./books/Starter/index.html" data-title="Starter" aria-label="Abrir American Think Starter">
+          <div class="cover" data-cover="./resources/starter.jpg" aria-hidden="true"></div>
+          <div class="card-info">
+            <h3>American Think Starter</h3>
+            <p>Starter Level</p>
+          </div>
+        </a>
+
+        <a class="card" href="./books/Level 1/index.html" data-title="1" aria-label="Abrir American Think 1">
+          <div class="cover" data-cover="./resources/1.jpg" aria-hidden="true"></div>
+          <div class="card-info">
+            <h3>American Think 1</h3>
+            <p>Level 1</p>
+          </div>
+        </a>
+
+        <a class="card" href="./books/Level 2/index.html" data-title="2" aria-label="Abrir American Think 2">
+          <div class="cover" data-cover="./resources/2.jpg" aria-hidden="true"></div>
+          <div class="card-info">
+            <h3>American Think 2</h3>
+            <p>Level 2</p>
+          </div>
+        </a>
+
+        <a class="card" href="./books/Level 3/index.html" data-title="3" aria-label="Abrir American Think 3">
+          <div class="cover" data-cover="./resources/3.jpg" aria-hidden="true"></div>
+          <div class="card-info">
+            <h3>American Think 3</h3>
+            <p>Level 3</p>
+          </div>
+        </a>
+
+        <a class="card" href="./books/Level 4/index.html" data-title="4" aria-label="Abrir American Think 4">
+          <div class="cover" data-cover="./resources/4.jpg" aria-hidden="true"></div>
+          <div class="card-info">
+            <h3>American Think 4</h3>
+            <p>Level 4</p>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="ano"></span> Ismael Costa • American Think</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
